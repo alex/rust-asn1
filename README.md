@@ -25,6 +25,13 @@ $ cargo add asn1 --no-default-features
 
 ### Unreleased
 
+### [0.25.1]
+
+#### Changes
+
+- Derived trait implementations are now marked with `#[automatically_derived]`.
+  ([#636](https://github.com/alex/rust-asn1/pull/636))
+
 ### [0.25.0]
 
 #### :rotating_light: Breaking changes
