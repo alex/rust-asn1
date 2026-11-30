@@ -25,6 +25,16 @@ $ cargo add asn1 --no-default-features
 
 ### Unreleased
 
+### [0.25.0]
+
+#### :rotating_light: Breaking changes
+
+- Parsing now enforces a maximum nesting depth, returning
+  `ParseErrorKind::ExceededMaxDepth` for deeply nested input instead of
+  exhausting the stack. As part of this, `SimpleAsn1Readable::parse_data`
+  takes a new `depth: Depth` argument, which implementations that parse nested
+  values must forward. ([#630](https://github.com/alex/rust-asn1/pull/630))
+
 ### [0.24.2]
 
 #### Added
